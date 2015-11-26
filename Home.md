@@ -1,2 +1,2 @@
-* Read the README.md
+* Read the [[README.md]]
 * [[ChangeLog]]
