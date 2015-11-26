@@ -1,6 +1,6 @@
 # Changelog
 
-Higher level change log. For details see commits.
+Higher level change log. For details see [commits](../commits/master).
 
 ## Version 5.0 (not yet released!)
 
