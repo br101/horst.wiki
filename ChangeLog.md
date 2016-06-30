@@ -2,7 +2,7 @@
 
 Higher level change log. For details see the [commit log](../commits/master).
 
-## Version 5.0 (not yet released!)
+## Version 5.0 (30.06.2016)
 
 * Added support for configuration file
 * Renamed command line options: -C is now -N for network server mode, and -c is -n for  network client. -c is used for specifying the configuration file now.
@@ -11,7 +11,7 @@ Higher level change log. For details see the [commit log](../commits/master).
 * Support for nl80211 based interface manipulation (Add monitor, get info, set channel...)
 * 802.11AC support
 
-## Version 4.2 (1.10.2014)
+## Version 4.2 (01.10.2014)
 
 * Fixed current Usage and thruput status bars
 * Added -u option for setting the upper channel limit
